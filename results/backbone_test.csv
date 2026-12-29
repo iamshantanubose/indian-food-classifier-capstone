@@ -1,0 +1,5 @@
+Borrowed model,Weights (M),Validation accuracy (%)
+MobileNetV2,2.3,46.2
+EfficientNetV2-B0,5.9,53.6
+EfficientNet-B3,10.8,53.6
+ConvNeXt-Tiny,27.8,49.5
